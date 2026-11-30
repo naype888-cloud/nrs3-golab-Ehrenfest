@@ -117,14 +117,24 @@ La borne sur ℂ^d est Cauchy–Schwarz plus la norme d'opérateur. La propositi
 
 ## 🔬 Contributions Physlib fusionnées liées
 
+<details>
+<summary><b>🔬 Contributions Physlib fusionnées liées (2 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
+
 | PR Physlib | Titre | Lien avec ce dépôt | Statut |
 |:---:|:---|:---|:---:|
 | [**#1762**](https://github.com/leanprover-community/physlib/pull/1762) | the Pauli matrices are a maximal anticommuting family | Maximalité des trois axes de Pauli (aucun quatrième dans su(2)), étape 4 | **MERGED** |
 | [**#1768**](https://github.com/leanprover-community/physlib/pull/1768) | the gamma matrices need four dimensions | Le d = 4 strict des matrices de Dirac, étape 4 | **MERGED** |
 
+</details>
+
 ---
 
 ## 📚 Catalogue des modules Lean
+
+<details>
+<summary><b>📚 Catalogue des modules Lean (4 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Module | Théorème principal | Signification | `sorry` |
 |:---|:---|:---|:---:|
@@ -132,6 +142,8 @@ La borne sur ℂ^d est Cauchy–Schwarz plus la norme d'opérateur. La propositi
 | [`NRS3Golab/InnerProductPi.lean`](NRS3Golab/InnerProductPi.lean) | `tendsto_archimedesPerimeter` | Produit scalaire → Cauchy–Schwarz → π exact (Archimède) | 0 |
 | [`NRS3Golab/OrbitStability.lean`](NRS3Golab/OrbitStability.lean) | `stable_iff_spacetime_four` | Ehrenfest : orbites stables ⟺ d < 4 ; parmi d ≥ 3, d + 1 = 4 | 0 |
 | [`NRS3Golab/QuantumStability.lean`](NRS3Golab/QuantumStability.lean) | `bddBelow_all_couplings_iff` | ℂ^d borné pour tout d ; dilatation bornée pour tout couplage ⟺ n = 3 | 0 |
+
+</details>
 
 ### Portée
 
@@ -143,6 +155,10 @@ La borne sur ℂ^d est Cauchy–Schwarz plus la norme d'opérateur. La propositi
 ---
 
 ## 🏛️ La mosaïque
+
+<details>
+<summary><b>🏛️ La mosaïque (16 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Dépôt | Objet |
 |:---|:---|
@@ -162,9 +178,15 @@ La borne sur ℂ^d est Cauchy–Schwarz plus la norme d'opérateur. La propositi
 | [`13 · nrs3-rovelli-lqg`](https://github.com/naype888-cloud/nrs3-rovelli-lqg) | Gravité quantique à boucles : spectre d'aire discrète, opérateur de surface et saturation de spin |
 | [`14 · nrs3-uncertainty-cone`](https://github.com/naype888-cloud/nrs3-uncertainty-cone) | Cône de lumière futur et cercle de Minkowski : structure causale sous revêtement SL(2, ℂ) |
 | [`15 · lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | 53 PRs fusionnées dans leanprover-community/physlib : catalogue de preuves formelles, `0 sorry`, ZFC |
+
+</details>
 ---
 
 ## ⏱️ Chronologie
+
+<details>
+<summary><b>⏱️ Chronologie (5 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Année | Résultat | Étape |
 |:---:|:---|:---:|
@@ -173,6 +195,8 @@ La borne sur ℂ^d est Cauchy–Schwarz plus la norme d'opérateur. La propositi
 | **1927** | Pauli : matrices de spin | 4 |
 | **1932** | Gołąb : le cercle unité d'un plan normé a un périmètre entre 6 et 8 | 1 |
 | **1963** | Tangherlini : champ de Schwarzschild en n dimensions (référence, non traité) | — |
+
+</details>
 
 ---
 
