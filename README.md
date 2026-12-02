@@ -2,8 +2,8 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/titre_golab.png"><img src="assets/claro/titre_golab.png" alt="RS^N³ · Gołąb" width="860"></picture>
-**"RS<sup>N</sup>³ · Gołąb"**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/titre_golab.png"><img src="assets/claro/titre_golab.png" alt="RS^N³ · Gołąb–Ehrenfest" width="860"></picture>
+**"RS<sup>N</sup>³ · Gołąb–Ehrenfest"**
 ### Le π d'un plan normé : 3 pour l'hexagone, 4 pour le carré, π exact pour le produit scalaire ; la stabilité choisit d = 3
 
 **Eduardo Nava Hernández**  
@@ -21,7 +21,7 @@
 > ### 🏛️ Le π d'un plan dépend de sa norme
 >
 > <div align="center">
-> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/plaque_golab_protagoniste.png"><img src="assets/claro/plaque_golab_protagoniste.png" alt="Gołąb : π_hex = 3, π_sq = 4 et 3 < π < 4 ; Archimède 2n sin(π/n) tend vers 2π ; Ehrenfest G'(r₀) = (d − 4) k r₀^(−d) ; stabilité quantique sur ℂ^d et en n = 3" width="860"></picture>
+> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/plaque_golab_protagoniste.png"><img src="assets/claro/plaque_golab_protagoniste.png" alt="Gołąb–Ehrenfest : π_hex = 3, π_sq = 4 et 3 < π < 4 ; Archimède 2n sin(π/n) tend vers 2π ; Ehrenfest G'(r₀) = (d − 4) k r₀^(−d) ; stabilité quantique sur ℂ^d et en n = 3" width="860"></picture>
 > </div>
 >
 > **1 · Les deux cas d'égalité de Gołąb (1932).** Mesuré avec sa propre norme, le cercle unité d'un plan normé a un périmètre entre 6 et 8. La norme hexagonale atteint 6, soit π_hex = 3 ; la norme du carré atteint 8, soit π_sq = 4.
@@ -170,7 +170,7 @@ La borne sur ℂ^d est Cauchy–Schwarz plus la norme d'opérateur. La propositi
 | [`05 · nrs3-tightbinding`](https://github.com/naype888-cloud/nrs3-tightbinding) | La chaîne de Physlib, le cube ouvert et la table périodique (H–Og), un cube 3D par élément |
 | [`06 · nrs3-cristales`](https://github.com/naype888-cloud/nrs3-cristales) | Cristaux : la symétrie donne la forme de Σ et Ω, le spectre donne la taille |
 | [`07 · nrs3-completude`](https://github.com/naype888-cloud/nrs3-completude) | Complétude constructive et limites spectrales par Robertson–Fiedler–Niven–Szegő |
-| [**08 · nrs3-golab**](https://github.com/naype888-cloud/nrs3-golab) | Gołąb, les deux extrêmes : π = 3 (hexagone), 4 (carré) ; produit scalaire → π exact ; stabilité en d = 3 *(ce dépôt)* |
+| [**08 · nrs3-golab**](https://github.com/naype888-cloud/nrs3-golab) | Gołąb–Ehrenfest : π = 3 (hexagone), 4 (carré) ; produit scalaire → π exact ; stabilité en d = 3 *(ce dépôt)* |
 | [`09 · nrs3-de-sitter`](https://github.com/naype888-cloud/nrs3-de-sitter) | Cosmologie de Sitter : rayon d'horizon L_dS, constante cosmologique positive et courbure |
 | [`10 · nrs3-bekenstein`](https://github.com/naype888-cloud/nrs3-bekenstein) | Thermodynamique des trous noirs : frontière à bits, entropie de Bekenstein–Hawking saturée |
 | [`11 · nrs3-landauer-carnot`](https://github.com/naype888-cloud/nrs3-landauer-carnot) | Limite de Landauer et cycle de Carnot : coût d'effacement d'un bit et dissipation minimale |
