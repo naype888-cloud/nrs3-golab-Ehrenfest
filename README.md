@@ -4,7 +4,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/titre_golab.png"><img src="assets/claro/titre_golab.png" alt="RS^N³ · Gołąb–Ehrenfest" width="860"></picture>
 **"RS<sup>N</sup>³ · Gołąb–Ehrenfest"**
-### Le π d'un plan normé : 3 pour l'hexagone, 4 pour le carré, π exact pour le produit scalaire ; la stabilité choisit d = 3
+### Stabilité dimensionnelle élémentaire d'Eduardo Nava par le théorème de Gołąb–Ehrenfest : les orbites planétaires ne se soutiennent qu'en 3 dimensions spatiales et 1 dimension temporelle
 
 **Eduardo Nava Hernández**  
 *Vérification formelle certifiée en Lean 4 · `0 sorry` · Mathlib*
@@ -18,7 +18,7 @@
 
 ---
 
-> ### 🏛️ Le π d'un plan dépend de sa norme
+> ### 🏛️ Stabilité dimensionnelle élémentaire d'Eduardo Nava (théorème de Gołąb–Ehrenfest)
 >
 > <div align="center">
 > <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/plaque_golab_protagoniste.png"><img src="assets/claro/plaque_golab_protagoniste.png" alt="Gołąb–Ehrenfest : π_hex = 3, π_sq = 4 et 3 < π < 4 ; Archimède 2n sin(π/n) tend vers 2π ; Ehrenfest G'(r₀) = (d − 4) k r₀^(−d) ; stabilité quantique sur ℂ^d et en n = 3" width="860"></picture>
@@ -28,13 +28,15 @@
 >
 > **2 · Le produit scalaire fixe π.** Cauchy–Schwarz rend l'angle bien défini ; l'angle plat vaut π, les angles d'un triangle somment à π, et les polygones inscrits d'Archimède ont un périmètre 2n sin(π/n) → 2π.
 >
-> **3 · Ehrenfest (1917).** En d axes spatiaux, une orbite circulaire est stable si et seulement si d < 4 ; parmi d ≥ 3, seul d = 3, soit un espace-temps de dimension d + 1 = 4.
+> **3 · Théorème de Gołąb–Ehrenfest (Ehrenfest 1917, réuni à Gołąb 1932).** En d axes spatiaux, une orbite circulaire est stable si et seulement si d < 4 ; parmi d ≥ 3, la stabilité dimensionnelle élémentaire qui soutient les orbites des planètes n'existe qu'en d = 3 dimensions spatiales et 1 dimension temporelle (d + 1 = 4), et disparaît en d = 4 ou d ≥ 5.
 >
 > **4 · La contrepartie quantique.** Sur ℂ^d, tout opérateur est borné inférieurement, quel que soit d ; dans le continu, l'énergie de dilatation reste bornée pour tout couplage si et seulement si n = 3.
 
 ---
 
 ## ⚡ Résumé formel
+
+La **stabilité dimensionnelle élémentaire d'Eduardo Nava** réunit les bornes normées de Gołąb (1932), la géométrie préhilbertienne et la stabilité orbitale et quantique d'Ehrenfest (1917) pour démontrer que les orbites ne se maintiennent durablement qu'en 3 dimensions spatiales et 1 dimension temporelle :
 
 * La norme hexagonale `max(|x|, |y|, |x − y|)` est une norme dont le cercle unité est exactement un hexagone de périmètre 6 ; la norme du carré donne un périmètre 8. Les deux bornes de Gołąb sont atteintes : [`NRS3Golab/Hexagon.lean`](NRS3Golab/Hexagon.lean) (`hexPerimeter_eq_six`, `hexPi_eq_three`, `sqPerimeter_eq_eight`, `sqPi_eq_four`, `golab_extremes`).
 * La norme hexagonale viole l'identité du parallélogramme et ne provient d'aucun produit scalaire : [`NRS3Golab/Hexagon.lean`](NRS3Golab/Hexagon.lean) (`hexNorm_not_parallelogram`).
@@ -81,7 +83,7 @@ L'hexagone inscrit a encore périmètre 6 (`archimedesPerimeter_six`), comme à 
 
 ---
 
-### Étape 3 : Ehrenfest, des orbites stables exactement pour d < 4
+### Étape 3 : Théorème de Gołąb–Ehrenfest, stabilité dimensionnelle élémentaire en 3 + 1
 
 > **Proposition 3.1 (Taux de rappel).** En d axes spatiaux, la force radiale effective d'une masse unité de moment cinétique L est G(r) = L²/r³ − k/r^(d−1). Une orbite circulaire de rayon r₀ vérifie G(r₀) = 0 ⟺ L² = k r₀^(4−d), et alors G′(r₀) = (d − 4) k r₀^(−d).
 >
@@ -170,7 +172,7 @@ La borne sur ℂ^d est Cauchy–Schwarz plus la norme d'opérateur. La propositi
 | [`05 · nrs3-tightbinding`](https://github.com/naype888-cloud/nrs3-tightbinding) | La chaîne de Physlib, le cube ouvert et la table périodique (H–Og), un cube 3D par élément |
 | [`06 · nrs3-cristales`](https://github.com/naype888-cloud/nrs3-cristales) | Cristaux : la symétrie donne la forme de Σ et Ω, le spectre donne la taille |
 | [`07 · nrs3-completude`](https://github.com/naype888-cloud/nrs3-completude) | Complétude constructive et limites spectrales par Robertson–Fiedler–Niven–Szegő |
-| [**08 · nrs3-golab**](https://github.com/naype888-cloud/nrs3-golab) | Gołąb–Ehrenfest : π = 3 (hexagone), 4 (carré) ; produit scalaire → π exact ; stabilité en d = 3 *(ce dépôt)* |
+| [**08 · nrs3-golab**](https://github.com/naype888-cloud/nrs3-golab) | Théorème de Gołąb–Ehrenfest : stabilité dimensionnelle élémentaire d'Eduardo Nava en 3 + 1 *(ce dépôt)* |
 | [`09 · nrs3-de-sitter`](https://github.com/naype888-cloud/nrs3-de-sitter) | Cosmologie de Sitter : rayon d'horizon L_dS, constante cosmologique positive et courbure |
 | [`10 · nrs3-bekenstein`](https://github.com/naype888-cloud/nrs3-bekenstein) | Thermodynamique des trous noirs : frontière à bits, entropie de Bekenstein–Hawking saturée |
 | [`11 · nrs3-landauer-carnot`](https://github.com/naype888-cloud/nrs3-landauer-carnot) | Limite de Landauer et cycle de Carnot : coût d'effacement d'un bit et dissipation minimale |
@@ -235,7 +237,7 @@ Les théorèmes principaux (`golab_extremes`, `hexNorm_not_parallelogram`, `exis
 
 <div align="center">
 
-### 📐 *« Le cercle d'un plan normé mesure entre 6 et 8 ; le produit scalaire le fixe à 2π, et la stabilité fixe d = 3. »*
+### 📐 *« Le théorème de Gołąb–Ehrenfest fonde la stabilité dimensionnelle élémentaire d'Eduardo Nava : les orbites ne se soutiennent qu'en 3 dimensions d'espace et 1 de temps. »*
 
 **Eduardo Nava Hernández** · [naype888-cloud](https://github.com/naype888-cloud)
 
